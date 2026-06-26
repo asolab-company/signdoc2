@@ -14,7 +14,7 @@ enum AppLinks {
         """
     }
 
-    static let weekly = "weekly"
+    static let weekly = "weekly2"
 
     static var shareItems: [Any] { [shareMessage, appURL] }
 }
